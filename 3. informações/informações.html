@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Conheça o FlexProduct Enterprise | Soluções Corporativas</title>
+    <link rel="stylesheet" href="style3.css">
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+    <header class="app-header">
+        <div class="app-nav-container">
+            <div class="app-logo">Flex<span>Product</span> <span class="badge">Enterprise</span></div>
+            <nav class="app-menu">
+                <a href="#agente" class="active"><i class="ph ph-cpu"></i> O Agente</a>
+                <a href="#dashboard"><i class="ph ph-chart-pie"></i> Desempenho</a>
+                <a href="#modulos"><i class="ph ph-books"></i> Módulos de Gestão</a>
+                <a href="#casos"><i class="ph ph-trend-up"></i> Casos de Sucesso</a>
+            </nav>
+            <div class="nav-actions">
+                <a href="C:\Users\ProCursos\Desktop\joão\site\1. principal\index.html" class="btn-home">Voltar ao Início</a>
+            </div>
+        </div>
+    </header>
+
+    <main class="app-content">
+        
+        <section id="agente" class="app-section hero-agent">
+            <div class="section-container grid-2">
+                <div class="agent-intro">
+                    <span class="tag-live"><span class="dot"></span> AGENTE ONLINE</span>
+                    <h1>Conheça o <strong>Nexus-CEO</strong></h1>
+                    <p class="subtitle">O seu agente especializado em diagnóstico e resolução de gargalos empresariais.</p>
+                    <p>Diga adeus ao caos organizacional. O Nexus-CEO analisa os dados da sua empresa, ouve as suas dores de gestão e projeta fluxos de trabalho automatizados instantaneamente.</p>
+                    
+                    <div class="interactive-console">
+                        <div class="console-header">
+                            <span class="console-title">Diagnóstico em Tempo Real (Demonstração)</span>
+                            <div class="console-dots"><span></span><span></span><span></span></div>
+                        </div>
+                        <div class="console-body" id="chat-stream">
+                            <p class="bot-msg"><strong>[Nexus-CEO]:</strong> Olá! Detectei uma queda de 14% na eficiência da sua cadeia de suprimentos este mês. Gostaria que eu criasse uma matriz de otimização e reorganizasse o calendário da equipe?</p>
+                        </div>
+                        <div class="console-footer">
+                            <button id="btn-simular-acao" class="btn-action-trigger">Simular Otimização</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="agent-stats">
+                    <div class="stat-card">
+                        <i class="ph ph-chart-line-up"></i>
+                        <h3>+42%</h3>
+                        <p>Média de aumento em eficiência operacional relatada por nossos clientes.</p>
+                    </div>
+                    <div class="stat-card">
+                        <i class="ph ph-clock-counter-clockwise"></i>
+                        <h3>18h</h3>
+                        <p>Poupadas semanalmente em reuniões desnecessárias de alinhamento.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="dashboard" class="app-section dashboard-section">
+            <div class="section-container">
+                <div class="center-title">
+                    <h2>Resultados Projetados pelo Nexus-CEO</h2>
+                    <p>Veja em tempo real o impacto fictício que a nossa plataforma traria para o faturamento e vendas da sua empresa.</p>
+                </div>
+
+                <div class="dashboard-controls">
+                    <button class="btn-filter active" onclick="filtrarDados('ano')">Visão Anual</button>
+                    <button class="btn-filter" onclick="filtrarDados('trimestre')">Último Trimestre</button>
+                </div>
+
+                <div class="dashboard-cards-grid">
+                    <div class="db-card">
+                        <div class="db-card-info">
+                            <span>Total em Vendas</span>
+                            <h3 id="txt-total-vendas">R$ 142.500,00</h3>
+                        </div>
+                        <i class="ph ph-currency-dollar text-green"></i>
+                    </div>
+                    <div class="db-card">
+                        <div class="db-card-info">
+                            <span>Novos Clientes</span>
+                            <h3 id="txt-novos-clientes">+348</h3>
+                        </div>
+                        <i class="ph ph-users text-blue"></i>
+                    </div>
+                    <div class="db-card">
+                        <div class="db-card-info">
+                            <span>Taxa de Conversão</span>
+                            <h3 id="txt-taxa-conversao">4.8%</h3>
+                        </div>
+                        <i class="ph ph-arrows-merge text-purple"></i>
+                    </div>
+                </div>
+
+                <div class="dashboard-charts-grid">
+                    <div class="chart-box">
+                        <h4>Evolução Mensal de Faturamento</h4>
+                        <canvas id="graficoLinha"></canvas>
+                    </div>
+                    <div class="chart-box">
+                        <h4>Vendas por Categoria de Produto</h4>
+                        <canvas id="graficoPizza"></canvas>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="modulos" class="app-section section-dark">
+            <div class="section-container">
+                <div class="center-title">
+                    <h2>Sua Trilha de Evolução Empresarial</h2>
+                    <p>Do controle de caixa à engenharia societária. Tudo o que você precisa para dominar o mercado.</p>
+                </div>
+
+                <div class="grid-2">
+                    <div class="knowledge-column">
+                        <h3><i class="ph ph-graduation-cap"></i> Fundamentos Fundamentais</h3>
+                        <div class="course-card">
+                            <span class="badge-level level-basic">Básico</span>
+                            <h4>Estruturação de Processos e Organização</h4>
+                            <p>Aprenda a mapear rotinas, eliminar redundâncias e desenhar o organograma perfeito para o seu modelo de negócio.</p>
+                        </div>
+                        <div class="course-card">
+                            <span class="badge-level level-basic">Básico</span>
+                            <h4>Controle Financeiro Essencial</h4>
+                            <p>Domínio absoluto de fluxo de caixa, DRE estruturado, margem de contribuição e ponto de equilíbrio sem complicação.</p>
+                        </div>
+                    </div>
+
+                    <div class="knowledge-column">
+                        <h3><i class="ph ph-crown"></i> Engenharia Avançada</h3>
+                        <div class="course-card">
+                            <span class="badge-level level-advanced">Complexo</span>
+                            <h4>Escalabilidade Dinâmica e Modelagem de Franquias</h4>
+                            <p>Como transformar sua operação local em um ecossistema replicável e atraente para investidores de Venture Capital.</p>
+                        </div>
+                        <div class="course-card">
+                            <span class="badge-level level-advanced">Complexo</span>
+                            <h4>Cultura Forte e Tração Baseada em OKRs</h4>
+                            <p>Implemente a metodologia de metas do Google para alinhar sua equipe rumo a uma execução implacável e hiperprodutiva.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="casos" class="app-section">
+            <div class="section-container">
+                <div class="center-title">
+                    <h2>Quem Teve a Empresa Transformada</h2>
+                    <p>Histórias reais de líderes que usaram nosso software para sair do operacional massacrante.</p>
+                </div>
+
+                <div class="testimonials-container">
+                    <article class="interview-card">
+                        <div class="interview-meta">
+                            <img src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=120&q=80" alt="Roberto Albuquerque" class="interview-avatar">
+                            <div>
+                                <h4>Roberto Albuquerque</h4>
+                                <p class="role">CEO da Albuquerque Logística</p>
+                            </div>
+                        </div>
+                        <blockquote>
+                            "Antes do FlexProduct Enterprise, eu trabalhava 14 horas por dia e sentia que estava sempre apagando incêndios. Minha empresa faturava bem, mas a desorganização interna estava destruindo nossa margem de lucro."
+                        </blockquote>
+                        <div class="interview-answer">
+                            <h5>Como o agente resolveu o problema?</h5>
+                            <p>"Nós ativamos o agente especializado. Em menos de 48 horas ele identificou três gargalos na nossa frota e sugeriu a reorganização total do nosso fluxo de entregas. Economizamos R$ 45.000 já no primeiro mês e hoje tenho controle absoluto da operação."</p>
+                        </div>
+                    </article>
+
+                    <article class="interview-card">
+                        <div class="interview-meta">
+                            <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=120&q=80" alt="Mariana Diniz" class="interview-avatar">
+                            <div>
+                                <h4>Dra. Mariana Diniz</h4>
+                                <p class="role">Fundadora da Rede Integra Odonto</p>
+                            </div>
+                        </div>
+                        <blockquote>
+                            "O maior desafio não era abrir clínicas, era gerenciar pessoas e processos complexos sem perder a qualidade."
+                        </blockquote>
+                        <div class="interview-answer">
+                            <h5>Qual foi o impacto dos módulos e do software?</h5>
+                            <p>"Os módulos complexos sobre governança e cultura baseada em OKRs nos deram o norte que faltava. O software alinhou os gerentes de todas as filiais automaticamente. Nosso faturamento triplicou em 8 meses apenas aplicando as noções de escala que o agente estruturou para nós."</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+
+            <section class="cta-final">
+            <div class="section-container center-content">
+                <h2>Pronto para transformar a realidade da sua empresa?</h2>
+                <p>O Nexus-CEO e toda a nossa trilha estratégica estão te esperando.</p>
+                <a href="C:\Users\ProCursos\Desktop\joão\site\2. cadastro\cadastro.html" class="btn-giant animate-pulse">Quero já!</a>
+            </div>
+        </section>
+        </section>
+    </main>
+
+    <footer class="app-footer">
+        <p>&copy; 2026 FlexProduct Enterprise. Todos os direitos reservados.</p>
+    </footer>
+
+    <script src="script3.js"></script>
+</body>
+</html>
